@@ -36,3 +36,8 @@ Hola, soy Noe. Desarrollo sistemas web que negocios reales usan todos los días,
 </picture>
 
 </div>
+
+
+## Contacto
+
+[noe.garcia.dev@gmail.com](mailto:noe.garcia.dev@gmail.com)
