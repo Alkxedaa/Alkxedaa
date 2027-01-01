@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,100:B7791F&height=180&section=header&text=Noe%20Alexander%20Garc%C3%ADa%20Mart%C3%ADnez&fontSize=36&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Construyo%20sistemas%20para%20negocios%20reales&descAlignY=58&descSize=16" alt="Noe Alexander García Martínez — Construyo sistemas para negocios reales" />
 
-**Estudiante de Ingeniería en Tecnologías de la Información e Innovación Digital · UPSLP**
+**Desarrollador de sistemas web en producción · Fundador de VinculaDigital**
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&center=true&vCenter=true&width=560&color=B7791F&lines=Sistemas+en+producci%C3%B3n%2C+con+clientes+reales;Agentes+de+WhatsApp+validados+contra+base+de+datos;VinculaDigital+%C2%B7+Charcas%2C+San+Luis+Potos%C3%AD" alt="Sistemas en producción, con clientes reales" />
 
