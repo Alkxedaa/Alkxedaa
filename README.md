@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,100:B7791F&height=180&section=header&text=Noe%20Alexander%20Garc%C3%ADa%20Mart%C3%ADnez&fontSize=36&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Construyo%20sistemas%20para%20negocios%20reales&descAlignY=58&descSize=16" alt="Noe Alexander García Martínez — Construyo sistemas para negocios reales" />
+<img src="assets/header.svg" width="100%" alt="Noe Alexander García Martínez, desarrollador de sistemas web en producción" />
 
-**Desarrollador de sistemas web en producción · Fundador de VinculaDigital**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1200&center=true&vCenter=true&width=620&color=B7791F&lines=Fundador+de+VinculaDigital;Agentes+de+WhatsApp+validados+contra+base+de+datos;Estudiante+de+Ingenier%C3%ADa+en+TI+%C2%B7+UPSLP" alt="Fundador de VinculaDigital" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&center=true&vCenter=true&width=560&color=B7791F&lines=Sistemas+en+producci%C3%B3n%2C+con+clientes+reales;Agentes+de+WhatsApp+validados+contra+base+de+datos;VinculaDigital+%C2%B7+Charcas%2C+San+Luis+Potos%C3%AD" alt="Sistemas en producción, con clientes reales" />
-
-[vinculadigital.com](https://vinculadigital.com) · [@vinculadigitalmx](https://www.instagram.com/vinculadigitalmx/) · Charcas, San Luis Potosí, México
+[![Sitio web](https://img.shields.io/badge/vinculadigital.com-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://vinculadigital.com)
+[![Instagram](https://img.shields.io/badge/%40vinculadigitalmx-111111?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/vinculadigitalmx/)
+[![Ubicación](https://img.shields.io/badge/Charcas%2C+San+Luis+Potos%C3%AD-111111?style=flat-square&logo=googlemaps&logoColor=white)](https://vinculadigital.com)
 
 </div>
 
@@ -14,17 +14,19 @@
 
 Desarrollador de sistemas web en producción para negocios en México y fundador de VinculaDigital. Especializado en agentes conversacionales de WhatsApp integrados con bases de datos en tiempo real, con validación de cada operación antes de su registro. Estudiante de Ingeniería en Tecnologías de la Información e Innovación Digital en la Universidad Politécnica de San Luis Potosí.
 
-## Proyectos en producción
+## Proyecto destacado
 
-**[Raids](https://raids.com.mx)** — Boletaje, despacho de flota y control financiero para agencias de transporte, con agente de WhatsApp que reserva validando cupos en vivo. `PHP · MySQL · WhatsApp`
+### [Raids](https://raids.com.mx)
 
-**[PlayHub](https://playhub.com.mx)** — Catálogos web para vendedores de cuentas de videojuegos y streaming: se ven como empresa y no pierden confirmaciones. `PHP · MySQL · JavaScript`
+Plataforma de boletaje, despacho de flota y control financiero para agencias de transporte. Su agente de WhatsApp atiende reservas como una persona, validando rutas, horarios y cupos contra la base de datos en vivo antes de confirmar cada lugar.
 
-**[LibreHora](https://librehora.vinculadigital.com)** — Agenda híbrida por citas para cualquier giro: agente de WhatsApp y link de reservas en la misma agenda. `PHP · MySQL · WhatsApp`
+![Estado](https://img.shields.io/badge/Estado-En+producci%C3%B3n-B7791F?style=flat-square)
+![PHP](https://img.shields.io/badge/PHP-111111?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-111111?style=flat-square&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white)
+![WhatsApp](https://img.shields.io/badge/Agente+de+WhatsApp-111111?style=flat-square&logo=whatsapp&logoColor=white)
 
-**[Áurea](https://aureainvita.vinculadigital.com)** — Invitaciones digitales para XV años, bodas y bautizos, con catálogo de diseños y página propia por evento. `HTML · CSS · JavaScript`
-
-<sub>Código fuente privado por tratarse de sistemas comerciales en operación.</sub>
+<sub>Código fuente privado por tratarse de un sistema comercial en operación.</sub>
 
 ## Tecnologías
 
@@ -38,10 +40,12 @@ Desarrollador de sistemas web en producción para negocios en México y fundador
 
 <div align="center">
 
+<img src="https://streak-stats.demolab.com/?user=Alkxedaa&hide_border=true&background=111111&ring=B7791F&fire=B7791F&currStreakLabel=B7791F&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Racha de contribuciones en GitHub" />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alkxedaa/Alkxedaa/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alkxedaa/Alkxedaa/output/github-contribution-grid-snake.svg" />
-  <img alt="Animación de mis contribuciones en GitHub" src="https://raw.githubusercontent.com/Alkxedaa/Alkxedaa/output/github-contribution-grid-snake.svg" />
+  <img width="100%" alt="Animación de mis contribuciones en GitHub" src="https://raw.githubusercontent.com/Alkxedaa/Alkxedaa/output/github-contribution-grid-snake.svg" />
 </picture>
 
 </div>
