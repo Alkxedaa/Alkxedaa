@@ -40,4 +40,4 @@ Hola, soy Noe. Desarrollo sistemas web que negocios reales usan todos los días,
 
 ## Contacto
 
-[noe.garcia.dev@gmail.com](mailto:noe.garcia.dev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/noe-alexander-garc%C3%ADa-mart%C3%ADnez-b73bb5459/)
+[noe.garcia.dev@gmail.com](mailto:noe.garcia.dev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/noegarciadev)
