@@ -36,12 +36,3 @@ Hola, soy Noe. Desarrollo sistemas web que negocios reales usan todos los días,
 </picture>
 
 </div>
-
-## Contacto
-
-<div align="center">
-
-<a href="https://vinculadigital.com"><img src="https://img.shields.io/badge/Sitio-vinculadigital.com-10141d?style=for-the-badge&logo=googlechrome&logoColor=f5b301" alt="Sitio web"/></a>
-<a href="https://www.instagram.com/vinculadigitalmx"><img src="https://img.shields.io/badge/Instagram-%40vinculadigitalmx-10141d?style=for-the-badge&logo=instagram&logoColor=f5b301" alt="Instagram"/></a>
-
-</div>
