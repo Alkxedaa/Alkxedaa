@@ -10,11 +10,11 @@
 
 </div>
 
-## Perfil profesional
+## Perfil
 
 Desarrollador de sistemas web en producción para negocios en México y fundador de VinculaDigital. Especializado en agentes conversacionales de WhatsApp integrados con bases de datos en tiempo real, con validación de cada operación antes de su registro. Estudiante de Ingeniería en Tecnologías de la Información e Innovación Digital en la Universidad Politécnica de San Luis Potosí.
 
-## Proyecto destacado
+## Proyecto
 
 ### [Raids](https://raids.com.mx)
 
@@ -36,14 +36,14 @@ Plataforma de boletaje, despacho de flota y control financiero para agencias de 
 
 </div>
 
-## Actividad en GitHub
+## Actividad
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=Alkxedaa&hide_border=true&background=111111&ring=B7791F&fire=B7791F&currStreakLabel=B7791F&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Racha de contribuciones en GitHub" />
+<img src="https://streak-stats.demolab.com/?user=Alkxedaa&locale=es&hide_border=true&background=111111&ring=B7791F&fire=B7791F&currStreakLabel=B7791F&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Racha de contribuciones en GitHub" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alkxedaa/Alkxedaa/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alkxedaa/Alkxedaa/output/github-contribution-grid-snake.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alkxedaa/Alkxedaa/output/github-contribution-grid-snake.svg" />
   <img width="100%" alt="Animación de mis contribuciones en GitHub" src="https://raw.githubusercontent.com/Alkxedaa/Alkxedaa/output/github-contribution-grid-snake.svg" />
 </picture>
