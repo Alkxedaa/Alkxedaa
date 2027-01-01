@@ -6,7 +6,7 @@
 
 [![Sitio web](https://img.shields.io/badge/vinculadigital.com-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://vinculadigital.com)
 [![Instagram](https://img.shields.io/badge/%40vinculadigitalmx-111111?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/vinculadigitalmx/)
-[![Ubicación](https://img.shields.io/badge/Charcas%2C+San+Luis+Potos%C3%AD-111111?style=flat-square&logo=googlemaps&logoColor=white)](https://vinculadigital.com)
+[![Ubicación](https://img.shields.io/badge/Charcas%2C%20San%20Luis%20Potos%C3%AD-111111?style=flat-square&logo=googlemaps&logoColor=white)](https://vinculadigital.com)
 
 </div>
 
@@ -20,7 +20,7 @@ Desarrollador de sistemas web en producción para negocios en México y fundador
 
 Plataforma de boletaje, despacho de flota y control financiero para agencias de transporte. Su agente de WhatsApp atiende reservas como una persona, validando rutas, horarios y cupos contra la base de datos en vivo antes de confirmar cada lugar.
 
-![Estado](https://img.shields.io/badge/Estado-En+producci%C3%B3n-B7791F?style=flat-square)
+![Estado](https://img.shields.io/badge/Estado-En%20producci%C3%B3n-B7791F?style=flat-square)
 ![PHP](https://img.shields.io/badge/PHP-111111?style=flat-square&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-111111?style=flat-square&logo=mysql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white)
