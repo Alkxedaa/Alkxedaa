@@ -1,36 +1,27 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Noe Alexander García Martínez, desarrollador de sistemas web en producción" />
-
-[![Sitio web](https://img.shields.io/badge/vinculadigital.com-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://vinculadigital.com)
-[![Instagram](https://img.shields.io/badge/%40vinculadigitalmx-111111?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/vinculadigitalmx/)
-[![Ubicación](https://img.shields.io/badge/Charcas%2C%20San%20Luis%20Potos%C3%AD-111111?style=flat-square&logo=googlemaps&logoColor=white)](https://vinculadigital.com)
+<img src="assets/header.svg" alt="Noe Alexander García Martínez, desarrollador de sistemas web en producción" width="100%"/>
 
 </div>
 
+Hola, soy Noe. Desarrollo sistemas web que negocios reales usan todos los días, del diseño a la operación en producción.
+
 ## Perfil
 
-Desarrollador de sistemas web en producción para negocios en México y fundador de VinculaDigital. Especializado en agentes conversacionales de WhatsApp integrados con bases de datos en tiempo real, con validación de cada operación antes de su registro. Estudiante de Ingeniería en Tecnologías de la Información e Innovación Digital en la Universidad Politécnica de San Luis Potosí.
+- Desarrollador de sistemas web en producción, especializado en agentes de WhatsApp y herramientas para negocios.
+- Estudiante de Ingeniería en Tecnologías de la Información e Innovación Digital en la UPSLP.
+- Charcas, San Luis Potosí, México.
 
-## Proyectos
+## Proyectos en producción
 
-### [Raids](https://raids.com.mx)
-
-Plataforma de boletaje, despacho de flota y control financiero para agencias de transporte. Su agente de WhatsApp atiende reservas como una persona, validando rutas, horarios y cupos contra la base de datos en vivo antes de confirmar cada lugar.
-
-![Estado](https://img.shields.io/badge/Estado-En%20producci%C3%B3n-B7791F?style=flat-square)
-![PHP](https://img.shields.io/badge/PHP-111111?style=flat-square&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-111111?style=flat-square&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white)
-![WhatsApp](https://img.shields.io/badge/Agente+de+WhatsApp-111111?style=flat-square&logo=whatsapp&logoColor=white)
-
-<sub>Código fuente privado por tratarse de un sistema comercial en operación.</sub>
+**[Raids](https://github.com/VinculaDigital/raids)** · Boletos, despacho y control financiero para agencias de transporte, con reservas por WhatsApp validadas contra la base de datos en vivo.
+<br/>PHP · MySQL · JavaScript · Agente de WhatsApp · [Web en vivo](https://raids.com.mx) · [Ficha del proyecto](https://github.com/VinculaDigital/raids)
 
 ## Tecnologías
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,mysql,js,html,css,py,git,github&perline=8" alt="PHP, MySQL, JavaScript, HTML, CSS, Python, Git y GitHub" />
+<img src="https://skillicons.dev/icons?i=php,mysql,js,html,css,git,github" alt="PHP, MySQL, JavaScript, HTML, CSS, Git y GitHub"/>
 
 </div>
 
@@ -39,9 +30,18 @@ Plataforma de boletaje, despacho de flota y control financiero para agencias de 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alkxedaa/Alkxedaa/output/github-contribution-grid-snake.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alkxedaa/Alkxedaa/output/github-contribution-grid-snake.svg" />
-  <img width="100%" alt="Animación de mis contribuciones en GitHub" src="https://raw.githubusercontent.com/Alkxedaa/Alkxedaa/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alkxedaa/Alkxedaa/output/github-contribution-grid-snake.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alkxedaa/Alkxedaa/output/github-contribution-grid-snake.svg"/>
+  <img alt="Actividad en GitHub" src="https://raw.githubusercontent.com/Alkxedaa/Alkxedaa/output/github-contribution-grid-snake.svg"/>
 </picture>
+
+</div>
+
+## Contacto
+
+<div align="center">
+
+<a href="https://vinculadigital.com"><img src="https://img.shields.io/badge/Sitio-vinculadigital.com-10141d?style=for-the-badge&logo=googlechrome&logoColor=f5b301" alt="Sitio web"/></a>
+<a href="https://www.instagram.com/vinculadigitalmx"><img src="https://img.shields.io/badge/Instagram-%40vinculadigitalmx-10141d?style=for-the-badge&logo=instagram&logoColor=f5b301" alt="Instagram"/></a>
 
 </div>
