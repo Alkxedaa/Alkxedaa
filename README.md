@@ -1,85 +1,47 @@
 <div align="center">
 
-# Noe Alexander García Martínez
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,100:B7791F&height=180&section=header&text=Noe%20Alexander%20Garc%C3%ADa%20Mart%C3%ADnez&fontSize=36&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Construyo%20sistemas%20para%20negocios%20reales&descAlignY=58&descSize=16" alt="Noe Alexander García Martínez — Construyo sistemas para negocios reales" />
 
-### Estudiante de Ingeniería en Tecnologías de la Información e Innovación Digital · UPSLP
+**Estudiante de Ingeniería en Tecnologías de la Información e Innovación Digital · UPSLP**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&center=true&vCenter=true&width=620&lines=Construyo+sistemas+para+negocios+reales;Agentes+de+WhatsApp+que+venden+y+reservan;VinculaDigital+%C2%B7+Charcas%2C+San+Luis+Potos%C3%AD" alt="Construyo sistemas para negocios reales" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&center=true&vCenter=true&width=560&color=B7791F&lines=Sistemas+en+producci%C3%B3n%2C+con+clientes+reales;Agentes+de+WhatsApp+validados+contra+base+de+datos;VinculaDigital+%C2%B7+Charcas%2C+San+Luis+Potos%C3%AD" alt="Sistemas en producción, con clientes reales" />
 
-[![VinculaDigital](https://img.shields.io/badge/VinculaDigital-vinculadigital.com-111111?style=for-the-badge)](https://vinculadigital.com)
-[![UPSLP](https://img.shields.io/badge/UPSLP-Ing.+en+Tecnolog%C3%ADas+de+la+Informaci%C3%B3n-0B5394?style=for-the-badge)](https://www.upslp.edu.mx)
-[![GitHub Pro](https://img.shields.io/badge/GitHub-Pro+%C2%B7+Student-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Alkxedaa)
+[vinculadigital.com](https://vinculadigital.com) · [@vinculadigitalmx](https://www.instagram.com/vinculadigitalmx/) · Charcas, San Luis Potosí, México
 
 </div>
 
-## Sobre mí
+## Perfil profesional
 
-- Construyo sistemas que negocios reales usan todos los días: boletaje y despacho para agencias de transporte, catálogos de venta, agendas de citas e invitaciones digitales.
-- Mi especialidad: agentes de WhatsApp que atienden como persona, pero validan cada dato contra la base de datos en vivo antes de guardar. Nada inventado.
-- Estudio en la UPSLP y trabajo en producción, así que diseño pensando en gente común y negocios chicos, no en demos bonitas.
-- El código de mis sistemas es privado porque es mi negocio. Aquí muestro los productos en producción, no el código.
+Desarrollador de sistemas web en producción para negocios en México y fundador de VinculaDigital. Especializado en agentes conversacionales de WhatsApp integrados con bases de datos en tiempo real, con validación de cada operación antes de su registro. Estudiante de Ingeniería en Tecnologías de la Información e Innovación Digital en la Universidad Politécnica de San Luis Potosí.
 
 ## Proyectos en producción
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**[Raids](https://raids.com.mx)** — Boletaje, despacho de flota y control financiero para agencias de transporte, con agente de WhatsApp que reserva validando cupos en vivo. `PHP · MySQL · WhatsApp`
 
-### Raids
-Boletaje, despacho de flota y control financiero para agencias de transporte, con agente de WhatsApp que reserva validando cupos en vivo.
+**[PlayHub](https://playhub.com.mx)** — Catálogos web para vendedores de cuentas de videojuegos y streaming: se ven como empresa y no pierden confirmaciones. `PHP · MySQL · JavaScript`
 
-[raids.com.mx](https://raids.com.mx) · En producción · Código privado
+**[LibreHora](https://librehora.vinculadigital.com)** — Agenda híbrida por citas para cualquier giro: agente de WhatsApp y link de reservas en la misma agenda. `PHP · MySQL · WhatsApp`
 
-</td>
-<td width="50%" valign="top">
+**[Áurea](https://aureainvita.vinculadigital.com)** — Invitaciones digitales para XV años, bodas y bautizos, con catálogo de diseños y página propia por evento. `HTML · CSS · JavaScript`
 
-### PlayHub
-Catálogos web para vendedores de cuentas de videojuegos y streaming: se ven como empresa y no pierden confirmaciones.
+<sub>Código fuente privado por tratarse de sistemas comerciales en operación.</sub>
 
-[playhub.com.mx](https://playhub.com.mx) · En producción · Código privado
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### LibreHora
-Agenda híbrida por citas para cualquier giro: agente de WhatsApp y link de reservas compartiendo la misma agenda.
-
-[librehora.vinculadigital.com](https://librehora.vinculadigital.com) · En producción · Código privado
-
-</td>
-<td width="50%" valign="top">
-
-### Áurea
-Invitaciones digitales para XV años, bodas y bautizos, con catálogo de diseños y página propia por evento.
-
-[aureainvita.vinculadigital.com](https://aureainvita.vinculadigital.com) · En producción · Código privado
-
-</td>
-</tr>
-</table>
-
-## Con qué trabajo
+## Tecnologías
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=php,mysql,js,html,css,py,git,github&perline=8" alt="PHP, MySQL, JavaScript, HTML, CSS, Python, Git y GitHub" />
 
-**PHP · MySQL · JavaScript · HTML/CSS · Python · Agentes de WhatsApp · GitHub**
-
 </div>
 
-## Actividad
+## Actividad en GitHub
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=Alkxedaa&hide_border=true&locale=es" alt="Racha de contribuciones de Alkxedaa" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alkxedaa/Alkxedaa/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alkxedaa/Alkxedaa/output/github-contribution-grid-snake.svg" />
+  <img alt="Animación de mis contribuciones en GitHub" src="https://raw.githubusercontent.com/Alkxedaa/Alkxedaa/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
-
-## Contacto
-
-- Web: [vinculadigital.com](https://vinculadigital.com)
-- Instagram: [@vinculadigitalmx](https://www.instagram.com/vinculadigitalmx/)
-- Charcas, San Luis Potosí, México
